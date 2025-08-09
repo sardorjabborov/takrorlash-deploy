@@ -1,0 +1,1 @@
+# takrorlash-deploy
